@@ -1,5 +1,5 @@
 
-# AI Integration with Symmetric Kernel
+# Symmetric Kernel
 
 Our templates utilize the concept of Symmetric Kernel for managing AI functions, providing a framework for orchestration.
 
