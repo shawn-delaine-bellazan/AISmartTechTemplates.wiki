@@ -1,8 +1,3 @@
-
-# Frequently Asked Questions (FAQ)
-
-Here are some commonly asked questions about AISmartTechTemplates:
-
 ## General
 
 **Q: What is AISmartTechTemplates?**
