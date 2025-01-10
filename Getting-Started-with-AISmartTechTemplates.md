@@ -1,6 +1,4 @@
 
-# Getting Started with AISmartTechTemplates
-
 ## Prerequisites
 
 - [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
